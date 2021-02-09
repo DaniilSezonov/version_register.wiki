@@ -1,2 +1,3 @@
 Welcome to the version_register wiki!
-[test](../Before-push)
+
+[Before push](../Before-push)
