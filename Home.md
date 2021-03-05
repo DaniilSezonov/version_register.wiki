@@ -1,3 +1,4 @@
-Welcome to the version_register wiki!
+# Welcome to the version_register wiki!
 
-[Before push](./Before-push)
+1. [Before push](./Before-push)
+2. [Available arguments](./Args)
